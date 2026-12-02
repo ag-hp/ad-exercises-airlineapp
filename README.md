@@ -19,4 +19,4 @@
 ### Actualizar el proyecto desde IntelliJ IDEA
 
 > [!TIP]
-> **Atajo IntelliJ:** <kbd>Ctrl</kbd> + <kbd>T</kbd> (descarga los últimos cambios del repositorio remoto al instante en local).
+> **Atajo:** <kbd>Ctrl</kbd> + <kbd>T</kbd> (descarga los últimos cambios del repositorio remoto al instante en local).
